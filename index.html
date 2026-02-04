@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine's Day Card</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <div class="particles-container" id="particlesContainer"></div>
+
+    <div class="main-content">
+      <div class="card">
+        <div id="questionContent" class="question-content">
+          <div class="title-section">
+            <h1 class="title">💕 Valentine's Day 💕</h1>
+            <div class="emoji-row">
+              <span class="emoji-spin">🌹</span>
+              <span class="emoji-bounce">💖</span>
+              <span class="emoji-spin">🌹</span>
+            </div>
+          </div>
+
+          <div class="question-section">
+            <p class="question-text">Will you be my Valentine?</p>
+            <p id="pleadingText" class="pleading-text hidden">
+              Please? 🥺 You know you want to say yes!
+            </p>
+            <p id="warningText" class="warning-text hidden">
+              The NO button is getting smaller... Just give up! 😊
+            </p>
+          </div>
+
+          <div class="buttons-container" id="buttonsContainer">
+            <button id="yesBtn" class="btn btn-yes">
+              <span>Yes! 💖</span>
+            </button>
+
+            <button id="noBtn" class="btn btn-no">NO</button>
+          </div>
+
+          <div id="counterText" class="counter-text hidden">
+            NO button dodges: <span id="counterNumber">0</span> 🏃‍♂️
+          </div>
+        </div>
+
+        <div id="successContent" class="success-content hidden">
+          <div id="sparklesContainer"></div>
+
+          <div>
+            <h2 class="success-title">Yay! 🎉💕</h2>
+            
+            <div class="celebration-emojis">
+              🎊 🎈 💖 🎈 🎊
+            </div>
+
+            <p class="success-subtitle">You've made me the happiest!</p>
+
+            <div class="message-box">
+              <p class="message-text">
+                Dear, Cesia, My Swan 🦢
+                <br /><br />
+                I promise I'm not just staring at you because you're graceful—though, let's be honest, you glide through the room while I'm over here doing accidental backflips. You are the elegant, serene center of my world, and I am... well, I'm the one currently plotting how to jump onto the kitchen counter the moment you turn your head.
+                <br /><br />
+                I know I don't "bark" my love (mostly because I literally can't), but I hope you hear it in my enthusiastic yodels and feel it when I'm hogging the warmest spot on the covers. You're the only person I'd ever consider sharing my favorite sunbeam with—and that's saying a lot, because those rays are prime real estate.
+                <br /><br />
+                Thank you for being the patient, beautiful Swan to my chaotic, curly-tailed energy. You're the best catch I've ever made, and I didn't even have to chase you across a field to prove it.
+                <br /><br />
+                Happy Valentine's Day! I'll try to be on my best behavior for at least five minutes. No promises.
+                <br /><br />
+                With a heart full of yips and zooms,
+                <br />
+                From your Basenji, Moza 🐕
+              </p>
+            </div>
+
+            <div class="image-container">
+              <img src="1770199342582.png" alt="Basenji" class="basenji-image" onerror="this.style.display='none'">
+            </div>
+
+            <div class="hearts-row">
+              ❤️❤️❤️❤️❤️
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
